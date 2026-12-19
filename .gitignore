@@ -1,0 +1,12 @@
+# Generated audio outputs
+*.wav
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
